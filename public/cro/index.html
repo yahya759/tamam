@@ -51,8 +51,10 @@ ul.clean li::before{content:"";position:absolute;inset-inline-start:0;top:.75em;
 .price p{color:#c7d2fe;font-size:.95rem;margin-bottom:20px}
 .price ul{list-style:none;text-align:start;max-width:380px;margin:0 auto 24px;display:grid;gap:8px;color:#e0e7ff;font-size:.98rem}
 .price ul li::before{content:"✓";margin-inline-end:10px;color:#fdba74;font-weight:700}
-.ph{background:#fef08a;color:#713f12;border-radius:6px;padding:0 6px;font-weight:600;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.price .ph{background:#fde047;color:#422006}
+.launch{display:inline-block;background:#fdba74;color:#431407;font-size:13px;font-weight:700;border-radius:999px;padding:2px 14px}
+.btn-sm{padding:9px 22px;font-size:.95rem;margin-top:10px}
+.price .launch{display:inline-block;background:#fdba74;color:#431407;font-size:13px;font-weight:700;border-radius:999px;padding:2px 14px}
+.btn-sm{padding:9px 22px;font-size:.95rem;margin-top:10px}
 details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px;margin-bottom:10px}
 summary{cursor:pointer;list-style:none;font-weight:600;color:var(--indigo);padding:16px 0;display:flex;justify-content:space-between;gap:12px}
 summary::-webkit-details-marker{display:none}
@@ -107,9 +109,9 @@ footer{padding:36px 0 20px;text-align:center;font-size:.85rem;color:#94a3b8;bord
 <div class="eyebrow">الثقة</div>
 <h2>ليش تقدر تعتمد على التدقيق</h2>
 <ul class="clean">
-<li>منهجية مسماة من <span class="ph">[عدد] نقطة فحص</span> تُطبّق على كل متجر بنفس الترتيب.</li>
-<li>نموذج تقرير حقيقي تشوفه قبل ما تقرر: <span class="ph">[رابط نموذج التقرير]</span></li>
-<li><strong>الضمان:</strong> <span class="ph">[اكتب الضمان، مثال: إذا ما لقيتلك 5 فرص تحسين واضحة، أرجعلك المبلغ كامل]</span></li>
+<li>منهجية تمام لرحلة الشراء: ٥٠ نقطة فحص تُطبّق على كل متجر بنفس الترتيب.</li>
+<li>نموذج تقرير حقيقي تشوفه قبل ما تقرر.<br><a class="btn btn-sm" href="https://wa.me/972597741299?text=%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%AA%D8%AF%D9%82%D9%8A%D9%82%20CRO%20%D9%82%D8%A8%D9%84%20%D9%85%D8%A7%20%D8%A3%D9%82%D8%B1%D8%B1." rel="noopener"><span>اطلب نموذج تقرير</span></a></li>
+<li><strong>الضمان:</strong> إذا ما لقيتلك 5 فرص تحسين واضحة، أرجعلك المبلغ كامل.</li>
 </ul>
 </section>
 
@@ -117,8 +119,8 @@ footer{padding:36px 0 20px;text-align:center;font-size:.85rem;color:#94a3b8;bord
 <div class="eyebrow">السرعة</div>
 <h2>بدون انتظار طويل</h2>
 <div class="grid two">
-<div class="card"><h3>أول 3 ملاحظات سريعة</h3><p>توصلك خلال <span class="ph">[24] ساعة</span> من استلام رابط متجرك.</p></div>
-<div class="card"><h3>التقرير الكامل</h3><p>جاهز خلال <span class="ph">[3] أيام عمل</span>.</p></div>
+<div class="card"><h3>أول 3 ملاحظات سريعة</h3><p>توصلك خلال ٢٤ ساعة من استلام رابط متجرك.</p></div>
+<div class="card"><h3>التقرير الكامل</h3><p>جاهز خلال ٣ أيام عمل.</p></div>
 </div>
 </section>
 
@@ -138,7 +140,8 @@ footer{padding:36px 0 20px;text-align:center;font-size:.85rem;color:#94a3b8;bord
 <h2>باقة وحدة، بدون خيارات</h2>
 <div class="price">
 <h3>تدقيق CRO الكامل</h3>
-<div class="amt"><span class="ph">[السعر] ريال</span></div>
+<div class="launch">سعر إطلاق لأول ٣ عملاء</div>
+<div class="amt">٩٠٠ ريال</div>
 <p>تُدفع مرة واحدة، بدون اشتراكات.</p>
 <ul>
 <li>تدقيق شامل للرئيسية والتصنيفات والمنتج والسلة والدفع</li>
@@ -155,7 +158,7 @@ footer{padding:36px 0 20px;text-align:center;font-size:.85rem;color:#94a3b8;bord
 <h2>قبل ما تقرر</h2>
 <details><summary>هل تعدّلون على المتجر؟</summary><p>لا. هذي الباقة تدقيق وتوصيات فقط. ما ندخل على متجرك ولا نغيّر فيه شي.</p></details>
 <details><summary>هل ينفع لمتجر جديد؟</summary><p>ينفع إذا المتجر مفتوح وفيه منتجات وصفحات دفع نقدر نراجعها. كلما كان فيه زيارات أكثر، كانت الملاحظات أدق.</p></details>
-<details><summary>كم يستغرق؟</summary><p>أول 3 ملاحظات خلال <span class="ph">[24] ساعة</span>، والتقرير الكامل خلال <span class="ph">[3] أيام عمل</span> من استلام رابط متجرك.</p></details>
+<details><summary>كم يستغرق؟</summary><p>أول 3 ملاحظات خلال ٢٤ ساعة، والتقرير الكامل خلال ٣ أيام عمل من استلام رابط متجرك.</p></details>
 <details><summary>كيف أستلم التقرير؟</summary><p>يوصلك على واتساب بتقرير عربي مع فيديو قصير يشرحه.</p></details>
 <details><summary>شو أحتاج أجهّز؟</summary><p>رابط متجرك فقط، وإجابة 3 أسئلة قصيرة. الباقي علينا.</p></details>
 </section>
