@@ -3,7 +3,10 @@ import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
 import {defineConfig, type Plugin} from 'vite';
-import {NICHES, NICHE_ORDER, type NicheContent} from './src/niches';
+import {NICHES, NICHE_ORDER} from './src/niches';
+import {CRO_META} from './src/croConfig';
+
+type PageMeta = {path: string; meta: {title: string; description: string; ogImage: string}};
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
@@ -19,7 +22,7 @@ function nichePagesPlugin(): Plugin {
   let template = '';
   let outDir = 'dist';
 
-  const fill = (html: string, n: NicheContent) =>
+  const fill = (html: string, n: PageMeta) =>
     html
       .replaceAll('__SITE_URL__', siteUrl)
       .replaceAll('__PAGE_URL__', `${siteUrl}${n.path}`)
@@ -41,6 +44,8 @@ function nichePagesPlugin(): Plugin {
     },
     closeBundle() {
       if (!template) return;
+      fs.mkdirSync(path.resolve(outDir, 'cro'), {recursive: true});
+      fs.writeFileSync(path.join(outDir, 'cro', 'index.html'), fill(template, {path: CRO_META.path, meta: CRO_META}));
       for (const id of NICHE_ORDER) {
         const dir = path.resolve(outDir, id);
         fs.mkdirSync(dir, {recursive: true});
