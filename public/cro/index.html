@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>تدقيق CRO لمتجرك على شوبيفاي | اعرف وين بيخسر متجرك مبيعات</title>
+<meta name="description" content="تدقيق CRO كامل لمتجرك على شوبيفاي بتقرير عربي واضح مرتب حسب الأثر، بدون ما تغيّر سطر كود واحد." />
+<meta name="theme-color" content="#FAFAFA" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{--ink:#121217;--indigo:#1e1b4b;--indigo2:#4f46e5;--cta:#F4511E;--cta2:#E64A19;--mute:#475569;--line:#e2e8f0;--bg:#FAFAFA}
+html,body{overflow-x:hidden}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"IBM Plex Sans Arabic","Cairo","Tajawal","Noto Sans Arabic","Geeza Pro",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:17px;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--indigo);line-height:1.35}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.eyebrow{font-size:14px;font-weight:600;color:var(--indigo2);margin-bottom:10px}
+h2{font-size:clamp(1.5rem,5vw,2rem);font-weight:700;margin-bottom:20px}
+h1{font-size:clamp(2rem,7.2vw,3.1rem);font-weight:700;margin-bottom:18px}
+h1 em{font-style:normal;color:var(--indigo2)}
+.sub{font-size:1.1rem;color:var(--mute);max-width:36em;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(90deg,#FF5722,var(--cta),var(--cta2));color:#fff;font-weight:600;font-size:1.05rem;text-decoration:none;border-radius:999px;padding:14px 34px;box-shadow:0 10px 24px -8px rgba(244,81,30,.5);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px -8px rgba(244,81,30,.6)}
+.btn:focus-visible{outline:4px solid rgba(251,146,60,.5);outline-offset:2px}
+.btn svg{width:20px;height:20px}
+.note{font-size:.9rem;color:#64748b;margin-top:14px}
+header{padding:22px 0}
+.brand{font-family:"Readex Pro",sans-serif;font-weight:700;color:var(--indigo);font-size:1.1rem;letter-spacing:.02em}
+.hero{padding:28px 0 64px}
+ul.clean{list-style:none;display:grid;gap:14px}
+ul.clean li{position:relative;padding-inline-start:30px}
+ul.clean li::before{content:"";position:absolute;inset-inline-start:0;top:.75em;width:12px;height:2px;background:var(--cta);border-radius:2px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 22px}
+.grid{display:grid;gap:14px}
+.card h3{font-size:1.05rem;margin-bottom:6px}
+.card p{color:var(--mute);font-size:.98rem;line-height:1.8}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:6px;padding:0 8px;margin-inline-end:6px}
+.hi{background:#fee2e2;color:#991b1b}.md{background:#fef3c7;color:#92400e}.lo{background:#e0e7ff;color:#3730a3}
+.steps{counter-reset:s;display:grid;gap:14px;list-style:none}
+.steps li{counter-increment:s;position:relative;padding-inline-start:52px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--indigo);color:#fff;font-family:"Readex Pro",sans-serif;font-weight:600;display:grid;place-items:center}
+.price{background:var(--indigo);color:#fff;border-radius:20px;padding:32px 24px;text-align:center}
+.price h3{color:#fff;font-size:1.3rem;margin-bottom:6px}
+.price .amt{font-family:"Readex Pro",sans-serif;font-size:2.4rem;font-weight:700;margin:10px 0}
+.price p{color:#c7d2fe;font-size:.95rem;margin-bottom:20px}
+.price ul{list-style:none;text-align:start;max-width:380px;margin:0 auto 24px;display:grid;gap:8px;color:#e0e7ff;font-size:.98rem}
+.price ul li::before{content:"✓";margin-inline-end:10px;color:#fdba74;font-weight:700}
+.ph{background:#fef08a;color:#713f12;border-radius:6px;padding:0 6px;font-weight:600;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.price .ph{background:#fde047;color:#422006}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;font-weight:600;color:var(--indigo);padding:16px 0;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1.4;color:var(--indigo2)}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute);padding-bottom:16px;font-size:.98rem}
+footer{padding:36px 0 20px;text-align:center;font-size:.85rem;color:#94a3b8;border-top:1px solid var(--line)}
+.sticky{position:fixed;inset-inline:0;bottom:0;z-index:20;background:rgba(250,250,250,.92);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 16px}
+.sticky .btn{width:100%;max-width:480px;margin:0 auto;display:flex}
+@media(min-width:700px){.grid.two{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="brand">TAMAM | تَمام</span></header>
+
+<section class="hero">
+<div class="eyebrow">تدقيق CRO لمتاجر شوبيفاي</div>
+<h1>اعرف بالضبط <em>وين بيخسر متجرك مبيعات</em> كل شهر، وشو تصلّح أولاً</h1>
+<p class="sub">تدقيق CRO كامل لمتجرك، بتقرير عربي واضح مرتب حسب الأثر، بدون ما تغيّر سطر كود واحد.</p>
+<a class="btn" href="https://wa.me/972597741299?text=%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AF%D9%82%D9%8A%D9%82%20CRO%20%D9%84%D9%85%D8%AA%D8%AC%D8%B1%D9%8A.%20%D8%B1%D8%A7%D8%A8%D8%B7%20%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1%3A%20" rel="noopener">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+<span>اطلب التدقيق</span></a>
+<p class="note">ترسل رابط متجرك على واتساب، والباقي علينا.</p>
+</section>
+
+<section>
+<div class="eyebrow">المشكلة</div>
+<h2>الزيارات موجودة، والمبيعات لا</h2>
+<ul class="clean">
+<li>تدفع على الإعلانات، والمبيعات واقفة.</li>
+<li>ما تعرف وين يطلع الزبون من المتجر: الصفحة الرئيسية؟ المنتج؟ السلة؟ الدفع؟</li>
+<li>كل واحد يعطيك رأي مختلف، وما عندك أولويات واضحة.</li>
+<li>تخاف تغيّر شي في المتجر فتخرب اللي شغال.</li>
+</ul>
+</section>
+
+<section>
+<div class="eyebrow">شو تاخذ بالضبط</div>
+<h2>تقرير عربي واضح، مرتب حسب الأثر</h2>
+<div class="grid two">
+<div class="card"><h3>تدقيق شامل لرحلة الزبون</h3><p>الصفحة الرئيسية، التصنيفات، صفحة المنتج، السلة، والدفع.</p></div>
+<div class="card"><h3>لقطات شاشة من متجرك أنت</h3><p>كل ملاحظة مشروحة على صفحتك الفعلية، مو كلام عام.</p></div>
+<div class="card"><h3>ترتيب حسب الأثر</h3><p><span class="tag hi">عالي</span><span class="tag md">وسط</span><span class="tag lo">منخفض</span> تعرف وين تبدأ.</p></div>
+<div class="card"><h3>أول 5 إصلاحات</h3><p>قائمة أولويات جاهزة للتنفيذ، تعطيها للمطوّر أو تنفذها بنفسك.</p></div>
+</div>
+<div class="card" style="margin-top:14px"><h3>فيديو قصير يشرح التقرير</h3><p>تفتح الفيديو وتفهم التقرير بدون ما تقرأ كل شي.</p></div>
+</section>
+
+<section>
+<div class="eyebrow">الثقة</div>
+<h2>ليش تقدر تعتمد على التدقيق</h2>
+<ul class="clean">
+<li>منهجية مسماة من <span class="ph">[عدد] نقطة فحص</span> تُطبّق على كل متجر بنفس الترتيب.</li>
+<li>نموذج تقرير حقيقي تشوفه قبل ما تقرر: <span class="ph">[رابط نموذج التقرير]</span></li>
+<li><strong>الضمان:</strong> <span class="ph">[اكتب الضمان، مثال: إذا ما لقيتلك 5 فرص تحسين واضحة، أرجعلك المبلغ كامل]</span></li>
+</ul>
+</section>
+
+<section>
+<div class="eyebrow">السرعة</div>
+<h2>بدون انتظار طويل</h2>
+<div class="grid two">
+<div class="card"><h3>أول 3 ملاحظات سريعة</h3><p>توصلك خلال <span class="ph">[24] ساعة</span> من استلام رابط متجرك.</p></div>
+<div class="card"><h3>التقرير الكامل</h3><p>جاهز خلال <span class="ph">[3] أيام عمل</span>.</p></div>
+</div>
+</section>
+
+<section>
+<div class="eyebrow">صفر جهد عليك</div>
+<h2>لا اجتماعات ولا تعقيد</h2>
+<ol class="steps">
+<li><strong>ترسل رابط متجرك</strong> على واتساب.</li>
+<li><strong>تجاوب على 3 أسئلة قصيرة</strong> عن متجرك وهدفك.</li>
+<li><strong>تستلم التقرير</strong>، والباقي علينا.</li>
+</ol>
+<p class="note">التواصل كله كتابة عبر واتساب، بدون مكالمات.</p>
+</section>
+
+<section>
+<div class="eyebrow">الباقة والسعر</div>
+<h2>باقة وحدة، بدون خيارات</h2>
+<div class="price">
+<h3>تدقيق CRO الكامل</h3>
+<div class="amt"><span class="ph">[السعر] ريال</span></div>
+<p>تُدفع مرة واحدة، بدون اشتراكات.</p>
+<ul>
+<li>تدقيق شامل للرئيسية والتصنيفات والمنتج والسلة والدفع</li>
+<li>تقرير عربي مرتب حسب الأثر مع لقطات من متجرك</li>
+<li>أولويات أول 5 إصلاحات</li>
+<li>فيديو يشرح التقرير</li>
+</ul>
+<a class="btn" href="https://wa.me/972597741299?text=%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AF%D9%82%D9%8A%D9%82%20CRO%20%D9%84%D9%85%D8%AA%D8%AC%D8%B1%D9%8A.%20%D8%B1%D8%A7%D8%A8%D8%B7%20%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1%3A%20" rel="noopener"><span>اطلب التدقيق</span></a>
+</div>
+</section>
+
+<section>
+<div class="eyebrow">أسئلة شائعة</div>
+<h2>قبل ما تقرر</h2>
+<details><summary>هل تعدّلون على المتجر؟</summary><p>لا. هذي الباقة تدقيق وتوصيات فقط. ما ندخل على متجرك ولا نغيّر فيه شي.</p></details>
+<details><summary>هل ينفع لمتجر جديد؟</summary><p>ينفع إذا المتجر مفتوح وفيه منتجات وصفحات دفع نقدر نراجعها. كلما كان فيه زيارات أكثر، كانت الملاحظات أدق.</p></details>
+<details><summary>كم يستغرق؟</summary><p>أول 3 ملاحظات خلال <span class="ph">[24] ساعة</span>، والتقرير الكامل خلال <span class="ph">[3] أيام عمل</span> من استلام رابط متجرك.</p></details>
+<details><summary>كيف أستلم التقرير؟</summary><p>يوصلك على واتساب بتقرير عربي مع فيديو قصير يشرحه.</p></details>
+<details><summary>شو أحتاج أجهّز؟</summary><p>رابط متجرك فقط، وإجابة 3 أسئلة قصيرة. الباقي علينا.</p></details>
+</section>
+
+<footer>TAMAM | تَمام</footer>
+</div>
+
+<div class="sticky"><a class="btn" href="https://wa.me/972597741299?text=%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AF%D9%82%D9%8A%D9%82%20CRO%20%D9%84%D9%85%D8%AA%D8%AC%D8%B1%D9%8A.%20%D8%B1%D8%A7%D8%A8%D8%B7%20%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1%3A%20" rel="noopener"><span>اطلب التدقيق</span></a></div>
+</body>
+</html>
