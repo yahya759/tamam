@@ -4,7 +4,7 @@
  */
 
 /** One-time price, in Saudi riyals (shown as written). */
-export const CRO_PRICE_SAR = '٩٠٠';
+export const CRO_PRICE_SAR = '٣٥٠';
 
 /** Full report delivery time (business days). */
 export const CRO_REPORT_DAYS = '٣';
